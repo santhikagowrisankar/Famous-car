@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Brands with Animations</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            background: #111;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        .car {
+            background: white;
+            margin: 30px;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            transition: all 0.4s ease;
+            animation: slideFade 1.2s ease;
+        }
+
+        .car:hover {
+            transform: translateY(-10px) scale(1.04);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            animation: glow 2s infinite alternate;
+        }
+
+        img {
+            display: block;
+            margin: 15px auto;
+            width: 100%;
+            max-width: 420px;
+            border-radius: 12px;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        p {
+            font-size: 14px;
+            line-height: 1.7;
+            color: #444;
+            text-align: justify;
+        }
+
+        /* Animations */
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        @keyframes slideFade {
+            from {
+                opacity: 0;
+                transform: translateY(60px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes float {
+            0% {transform: translateY(0);}
+            50% {transform: translateY(-10px);}
+            100% {transform: translateY(0);}
+        }
+
+        @keyframes glow {
+            from {color: #333;}
+            to {color: #007BFF;}
+        }
+
+    </style>
+</head>
+
+<body>
+
+<h1>🚗 Famous Car Brands with Animations 🚗</h1>
+
+<div class="car">
+    <h2>BMW</h2>
+    <img src="https://cdn-s3.autocarindia.com/BMW/X3/BMW_X3_30_xDrive_Front_Quarter_Tracking.jpg?w=640&q=75">
+    <h4>
+        BMW is a luxury car brand from Germany known for performance and comfort.
+        It uses petrol, diesel, and hybrid engines. The engine works by burning fuel
+        to produce energy, which powers the car smoothly. BMW cars are stylish,
+        fast, and provide excellent driving experience.
+    </h4>
+</div>
+
+<div class="car">
+    <h2>Audi</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/2018_Audi_A7_S_Line_40_TDi_S-A_2.0.jpg/1280px-2018_Audi_A7_S_Line_40_TDi_S-A_2.0.jpg">
+    <h4>
+        Audi is a premium brand famous for advanced technology and design.
+        It uses powerful engines and electric motors. The Quattro system helps
+        in better grip and control. Audi cars are comfortable, safe, and modern.
+    </h4>
+</div>
+
+<div class="car">
+    <h2>Mercedes-Benz</h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTgqoYcrvzD8BBgycdxwk5z5aUcgTRILo6sA&s">
+    <h4>
+        Mercedes-Benz is known for luxury and safety. It uses high-performance engines
+        and advanced features. The engine converts fuel into motion, giving smooth
+        and powerful driving. These cars are elegant and technologically advanced.
+    </h4>
+</div>
+
+<div class="car">
+    <h2>Tesla</h2>
+    <img src="https://static.independent.co.uk/2025/10/10/16/58/Tesla-Model-Y-Performance.png">
+    <h4>
+        Tesla produces electric cars powered by batteries. It uses an electric motor
+        instead of fuel engines. The battery supplies electricity to run the car.
+        Tesla cars are eco-friendly, silent, and very fast with modern features.
+    </h4>
+</div>
+
+<div class="car">
+    <h2>Ferrari</h2>
+    <img src="https://etimg.etb2bimg.com/photo/101380711.cms">
+    <h4>
+        Ferrari is a sports car brand built for speed. It uses powerful petrol engines
+        designed for racing. These engines produce high acceleration and top speed.
+        Ferrari cars are luxurious, fast, and visually stunning.
+    </h4>
+</div>
+
+</body>
+</html>
